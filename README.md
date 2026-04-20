@@ -90,4 +90,4 @@ jupyter notebook
 👨‍💻 Author
 
 Manush
-📧 your-email@example.com
+
