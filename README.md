@@ -81,10 +81,6 @@ jupyter notebook
 
 ---
 
-📷 Output
-
-(Add screenshots of graphs and results here)
-
 ---
 
 👨‍💻 Author
